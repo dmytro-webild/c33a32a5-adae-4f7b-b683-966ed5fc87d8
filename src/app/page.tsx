@@ -66,7 +66,7 @@ export default function LandingPage() {
       ]}
       mediaItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/street-view-frankfurt-downtown-germany_1268-20879.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/street-view-frankfurt-downtown-germany_1268-20879.jpg?_wi=1",
           imageAlt: "Modern office space at Hauptwache",
         },
         {
@@ -106,7 +106,7 @@ export default function LandingPage() {
           quote: "A great place in Frankfurt — everything you need is right here.",
           tag: "Tenant",
           avatarSrc: "http://img.b2bpic.net/free-photo/successful-senior-businessman-standing-window_1262-3120.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/street-view-frankfurt-downtown-germany_1268-20879.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/street-view-frankfurt-downtown-germany_1268-20879.jpg?_wi=2",
           imageAlt: "professional business portrait",
         },
         {
@@ -139,7 +139,7 @@ export default function LandingPage() {
           quote: "Beautiful surroundings and a strong business presence.",
           tag: "User",
           avatarSrc: "http://img.b2bpic.net/free-photo/meeting-room_1098-19954.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/high-speed-optical-cable-fast-data-broadband-transfer-fiber-connection-abstract-tech-background_272375-5414.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/high-speed-optical-cable-fast-data-broadband-transfer-fiber-connection-abstract-tech-background_272375-5414.jpg?_wi=1",
           imageAlt: "professional business portrait",
         },
         {
@@ -173,7 +173,7 @@ export default function LandingPage() {
         {
           title: "Unmatched Connectivity",
           description: "Seamless access to all U-Bahn and S-Bahn lines right outside your office.",
-          imageSrc: "http://img.b2bpic.net/free-photo/high-speed-optical-cable-fast-data-broadband-transfer-fiber-connection-abstract-tech-background_272375-5414.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/high-speed-optical-cable-fast-data-broadband-transfer-fiber-connection-abstract-tech-background_272375-5414.jpg?_wi=2",
         },
         {
           title: "Modern Spaces",
